@@ -1,6 +1,6 @@
 {
-  "data_base": "21/12/2026",
-  "hora_coleta": "19:53",
+  "data_base": "23/12/2026",
+  "hora_coleta": "17:30",
   "stats": {
     "boi_cepea_brl_arroba": {
       "nome": "Boi Gordo",
@@ -9,15 +9,15 @@
       "grupo": "Proteínas",
       "fonte_label": "CEPEA/B3",
       "fonte_desc": "CEPEA/B3 · Boi Gordo",
-      "data_ref": "21/12/2026",
+      "data_ref": "23/12/2026",
       "estimado": false,
-      "last": 393.55,
-      "var7": 8.6,
-      "var30": 8.6,
-      "var90": 12.2,
-      "mm20": 363.96,
+      "last": 394.0,
+      "var7": 8.7,
+      "var30": 8.7,
+      "var90": 12.4,
+      "mm20": 363.98,
       "mm60": 362.9,
-      "vol30": 24.9,
+      "vol30": 25.3,
       "score": 5,
       "sinal": "ALTA",
       "probs": [
@@ -45,7 +45,7 @@
         1.2
       ],
       "min": 301.8,
-      "max": 393.55,
+      "max": 394.0,
       "hist": [
         362.4,
         362.4,
@@ -72,7 +72,7 @@
         362.4,
         362.4,
         362.4,
-        393.55
+        394.0
       ],
       "dates": [
         "05/07/26",
@@ -110,15 +110,15 @@
       "grupo": "Proteínas",
       "fonte_label": "CEPEA",
       "fonte_desc": "CEPEA · Frango Congelado",
-      "data_ref": "21/12/2026",
+      "data_ref": "23/12/2026",
       "estimado": false,
-      "last": 8.22,
-      "var7": 13.7,
-      "var30": 13.7,
-      "var90": 20.7,
+      "last": 8.21,
+      "var7": 13.6,
+      "var30": 13.6,
+      "var90": 20.6,
       "mm20": 7.28,
       "mm60": 7.25,
-      "vol30": 39.7,
+      "vol30": 39.3,
       "score": 5,
       "sinal": "LATERAL",
       "probs": [
@@ -173,7 +173,7 @@
         7.23,
         7.23,
         7.23,
-        8.22
+        8.21
       ],
       "dates": [
         "05/07/26",
@@ -211,15 +211,15 @@
       "grupo": "Proteínas",
       "fonte_label": "CEPEA",
       "fonte_desc": "CEPEA · Suíno SP",
-      "data_ref": "21/12/2026",
+      "data_ref": "23/12/2026",
       "estimado": false,
-      "last": 5.29,
-      "var7": -4.9,
-      "var30": -4.9,
-      "var90": -24.1,
+      "last": 5.3,
+      "var7": -4.7,
+      "var30": -4.7,
+      "var90": -24.0,
       "mm20": 5.55,
       "mm60": 5.88,
-      "vol30": 14.1,
+      "vol30": 13.6,
       "score": -5,
       "sinal": "ALTA",
       "probs": [
@@ -246,7 +246,7 @@
         0.1,
         3.1
       ],
-      "min": 5.29,
+      "min": 5.3,
       "max": 9.35,
       "hist": [
         5.56,
@@ -274,7 +274,7 @@
         5.56,
         5.56,
         5.56,
-        5.29
+        5.3
       ],
       "dates": [
         "05/07/26",
@@ -413,15 +413,15 @@
       "grupo": "Grãos",
       "fonte_label": "CEPEA/ESALQ",
       "fonte_desc": "CEPEA/ESALQ · Milho ESALQ",
-      "data_ref": "21/12/2026",
+      "data_ref": "23/12/2026",
       "estimado": false,
-      "last": 65.73,
-      "var7": -0.9,
-      "var30": -0.9,
-      "var90": -7.9,
-      "mm20": 66.33,
+      "last": 65.87,
+      "var7": -0.7,
+      "var30": -0.7,
+      "var90": -7.7,
+      "mm20": 66.34,
       "mm60": 67.53,
-      "vol30": 2.8,
+      "vol30": 2.1,
       "score": -5,
       "sinal": "BAIXA",
       "probs": [
@@ -476,7 +476,7 @@
         66.36,
         66.36,
         66.36,
-        65.73
+        65.87
       ],
       "dates": [
         "05/07/26",
@@ -514,15 +514,15 @@
       "grupo": "Grãos",
       "fonte_label": "CEPEA/ESALQ",
       "fonte_desc": "CEPEA/ESALQ · Soja Paranaguá",
-      "data_ref": "21/12/2026",
+      "data_ref": "23/12/2026",
       "estimado": false,
-      "last": 165.59,
-      "var7": 30.5,
-      "var30": 30.5,
-      "var90": 26.8,
-      "mm20": 128.83,
-      "mm60": 127.98,
-      "vol30": 88.4,
+      "last": 163.05,
+      "var7": 28.5,
+      "var30": 28.5,
+      "var90": 24.8,
+      "mm20": 128.71,
+      "mm60": 127.93,
+      "vol30": 82.6,
       "score": 5,
       "sinal": "BAIXA",
       "probs": [
@@ -550,7 +550,7 @@
         5.5
       ],
       "min": 124.34,
-      "max": 165.59,
+      "max": 163.05,
       "hist": [
         126.9,
         126.9,
@@ -577,7 +577,7 @@
         126.9,
         126.9,
         126.9,
-        165.59
+        163.05
       ],
       "dates": [
         "05/07/26",
@@ -615,15 +615,15 @@
       "grupo": "Grãos",
       "fonte_label": "CEPEA/ESALQ",
       "fonte_desc": "CEPEA/ESALQ · Soja PR",
-      "data_ref": "21/12/2026",
+      "data_ref": "23/12/2026",
       "estimado": false,
-      "last": 157.13,
-      "var7": 30.4,
-      "var30": 30.4,
-      "var90": 27.3,
-      "mm20": 122.32,
-      "mm60": 121.7,
-      "vol30": 88.1,
+      "last": 156.35,
+      "var7": 29.8,
+      "var30": 29.8,
+      "var90": 26.7,
+      "mm20": 122.28,
+      "mm60": 121.68,
+      "vol30": 86.3,
       "score": 5,
       "sinal": "BAIXA",
       "probs": [
@@ -651,7 +651,7 @@
         5.5
       ],
       "min": 118.69,
-      "max": 157.13,
+      "max": 156.35,
       "hist": [
         120.49,
         120.49,
@@ -678,7 +678,7 @@
         120.49,
         120.49,
         120.49,
-        157.13
+        156.35
       ],
       "dates": [
         "05/07/26",
@@ -716,15 +716,15 @@
       "grupo": "Grãos",
       "fonte_label": "CEPEA",
       "fonte_desc": "CEPEA · Trigo PR",
-      "data_ref": "21/12/2026",
+      "data_ref": "23/12/2026",
       "estimado": false,
-      "last": 1599.31,
-      "var7": 19.5,
-      "var30": 19.5,
-      "var90": 27.8,
-      "mm20": 1351.26,
-      "mm60": 1325.03,
-      "vol30": 56.5,
+      "last": 1598.13,
+      "var7": 19.4,
+      "var30": 19.4,
+      "var90": 27.7,
+      "mm20": 1351.21,
+      "mm60": 1325.01,
+      "vol30": 56.3,
       "score": 5,
       "sinal": "LATERAL",
       "probs": [
@@ -752,7 +752,7 @@
         0.5
       ],
       "min": 1158.45,
-      "max": 1599.31,
+      "max": 1598.13,
       "hist": [
         1338.21,
         1338.21,
@@ -779,7 +779,7 @@
         1338.21,
         1338.21,
         1338.21,
-        1599.31
+        1598.13
       ],
       "dates": [
         "05/07/26",
@@ -817,7 +817,7 @@
       "grupo": "Grãos",
       "fonte_label": "CEPEA/IRGA",
       "fonte_desc": "CEPEA/IRGA · Arroz IRGA-RS",
-      "data_ref": "21/12/2026",
+      "data_ref": "23/12/2026",
       "estimado": false,
       "last": 80.63,
       "var7": 28.5,
@@ -918,15 +918,15 @@
       "grupo": "Outros",
       "fonte_label": "CEPEA/ESALQ",
       "fonte_desc": "CEPEA/ESALQ · Café Arábica",
-      "data_ref": "21/12/2026",
+      "data_ref": "23/12/2026",
       "estimado": false,
-      "last": 1690.16,
-      "var7": -7.0,
-      "var30": -7.0,
-      "var90": -13.9,
-      "mm20": 1810.9,
-      "mm60": 1827.77,
-      "vol30": 20.3,
+      "last": 1699.04,
+      "var7": -6.5,
+      "var30": -6.5,
+      "var90": -13.4,
+      "mm20": 1811.35,
+      "mm60": 1827.92,
+      "vol30": 18.9,
       "score": -5,
       "sinal": "BAIXA",
       "probs": [
@@ -953,7 +953,7 @@
         2.5,
         1.5
       ],
-      "min": 1690.16,
+      "min": 1699.04,
       "max": 2376.04,
       "hist": [
         1817.26,
@@ -981,7 +981,7 @@
         1817.26,
         1817.26,
         1817.26,
-        1690.16
+        1699.04
       ],
       "dates": [
         "05/07/26",
@@ -1019,15 +1019,15 @@
       "grupo": "Outros",
       "fonte_label": "CEPEA/ESALQ",
       "fonte_desc": "CEPEA/ESALQ · Açúcar Cristal SP",
-      "data_ref": "21/12/2026",
+      "data_ref": "23/12/2026",
       "estimado": false,
-      "last": 139.78,
-      "var7": 45.5,
-      "var30": 45.5,
-      "var90": 38.0,
-      "mm20": 98.25,
-      "mm60": 100.03,
-      "vol30": 131.9,
+      "last": 139.18,
+      "var7": 44.9,
+      "var30": 44.9,
+      "var90": 37.4,
+      "mm20": 98.22,
+      "mm60": 100.02,
+      "vol30": 130.1,
       "score": 5,
       "sinal": "LATERAL",
       "probs": [
@@ -1055,7 +1055,7 @@
         1.0
       ],
       "min": 95.79,
-      "max": 139.78,
+      "max": 139.18,
       "hist": [
         96.06,
         96.06,
@@ -1082,7 +1082,7 @@
         96.06,
         96.06,
         96.06,
-        139.78
+        139.18
       ],
       "dates": [
         "05/07/26",
@@ -1120,15 +1120,15 @@
       "grupo": "Macro",
       "fonte_label": "BCB PTAX",
       "fonte_desc": "BCB PTAX · PTAX",
-      "data_ref": "21/12/2026",
+      "data_ref": "23/12/2026",
       "estimado": false,
-      "last": 5.68,
-      "var7": -1.9,
-      "var30": 2.3,
-      "var90": 12.3,
+      "last": 5.66,
+      "var7": -1.2,
+      "var30": 1.2,
+      "var90": 12.5,
       "mm20": 5.71,
-      "mm60": 5.61,
-      "vol30": 17.2,
+      "mm60": 5.63,
+      "vol30": 16.6,
       "score": 3,
       "sinal": "BAIXA",
       "probs": [
@@ -1183,7 +1183,7 @@
         5.69,
         5.74,
         5.68,
-        5.68
+        5.66
       ],
       "dates": [
         "05/07/26",
